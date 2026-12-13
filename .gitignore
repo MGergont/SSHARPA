@@ -1,0 +1,14 @@
+EXPORT.txt
+*.pem
+*.key
+*.ppk
+*.exe
+*.test
+*.out
+id_rsa*
+.env
+.idea/
+.vscode/
+id_ed25519*
+/bin/
+/dist/
